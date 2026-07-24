@@ -2,7 +2,7 @@ import { FcLike } from "react-icons/fc";
 
 function MovieCard({movie}) {
 
-    function onFavoriteClick() {
+    function onLike() {
         alert("clicked")
     }
 
@@ -10,7 +10,7 @@ function MovieCard({movie}) {
         <div className="movie-poster">
             <img src={movie.url} alt={movie.title} />
             <div className="movie-overlay">
-                <button className="favorite-btn" onClick={onFavoriteClick}>
+                <button className="favorite-btn" onClick={onLike}>
                     <FcLike />
                 </button>
             </div>
@@ -19,6 +19,7 @@ function MovieCard({movie}) {
             <h3>{movie.title}</h3>
             <p>{movie.release_date}</p>
         </div>
+        <div></div>
     </div>;
 }
 
